@@ -1,0 +1,54 @@
+[
+  {
+    "ContainingType": "AI.GKAssistant.Api.Controllers.AIController",
+    "Method": "AskQuestion",
+    "RelativePath": "api/AI/ask",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "AI.GKAssistant.Api.Dtos.AskQuestionRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AI.GKAssistant.Api.Controllers.ApiAIController",
+    "Method": "AskQuestionWithGemini",
+    "RelativePath": "api/ApiAI/ask-with-gemini",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "AI.GKAssistant.Api.Dtos.AskQuestionRequestDto",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "AI.GKAssistant.Api.Dtos.AskQuestionResponseDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "AI.GKAssistant.Api.Controllers.HealthController",
+    "Method": "Get",
+    "RelativePath": "api/Health",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
